@@ -21,18 +21,23 @@ family:
     text: Family shrink and free spirit
   - name: Olga
     photo: /photos/family/olga.jpg
+    text: Caretaker Cook
   - name: Vova
     photo: /photos/family/vova.jpg
+    text: Brainy Captain
   - name: Eugene
     photo: /photos/family/eugene.jpg
     text: Innovator and adventure seeker
     link: https://eugsokolov.github.io/
   - name: Anton
     photo: /photos/family/anton.jpg
+    text: Businessman and financier
   - name: Liz
     photo: /photos/family/liz.jpg
+    text: Amazing
   - name: Julia
     photo: /photos/family/julia.jpg
+    text: Shopaholic and doctor (in training)
   - name: Mocha
     photo: /photos/family/mocha.jpg
     text: Ball rescuer and loves everyone

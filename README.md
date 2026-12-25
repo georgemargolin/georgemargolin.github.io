@@ -4,6 +4,8 @@ Live at https://georgemargolin.github.io. Edit it at https://georgemargolin.gith
 
 ## Editing guide for George
 
+You only need a web browser: Chrome or Edge on Windows. There is nothing to install.
+
 ### First time only: get your key
 
 1. Sign in to GitHub as `georgemargolin` and open [New fine-grained token](https://github.com/settings/personal-access-tokens/new).
@@ -31,7 +33,21 @@ To work on a memory before showing it, turn off **Show on the website**.
 
 ### Trips with several stops
 
-For a cruise or tour, first save the main trip with just a name, date and cover photo. Then add each stop as its own memory: choose the main trip under **Part of a longer trip** and give it a **Stop number**.
+A cruise or tour is still one memory:
+
+1. Click **Memories**, then **New**. Fill in the name, date and a cover photo.
+2. Click **Add Stop**. Type the name of the place and, if you like, the date.
+3. Under that stop's **Photos**, click **Browse**, then **Upload**, and add its photos.
+4. Repeat for each stop. Drag stops to change their order.
+5. Click **Save**.
+
+Cruises from the old website are built differently: each stop is its own memory, joined to a main trip. Edit them where they are.
+
+### Upload many photos at once
+
+Before you start, put the photos of each stop in their own folder on your computer. In the upload window, open the folder, click one photo, press **Ctrl+A** to select them all, and click **Open**. Photos are made smaller for you, so upload the originals. Keep the page open until the upload finishes.
+
+For a big trip, save after every stop or two, so a lost connection cannot undo much work.
 
 ### Change an old memory
 
