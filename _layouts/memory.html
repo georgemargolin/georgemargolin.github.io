@@ -17,12 +17,24 @@ layout: default
     {% for s in siblings %}<a href="{{ s.url | relative_url }}"{% if s.url == page.url %} aria-current="page"{% endif %}>{{ s.title | escape }}</a>{% endfor %}
   </nav>{% endif %}
 
-  {% if page.photos.size > 0 %}{% include slideshow.html %}
+  {% if page.stops.size > 1 %}<nav class="wrap stops" aria-label="Stops on this trip">
+    {% for s in page.stops %}<a href="#stop-{{ forloop.index }}">{{ s.title | escape }}</a>{% endfor %}
+  </nav>{% endif %}
+
+  {% if page.photos.size > 0 %}{% include slideshow.html photos=page.photos title=page.title %}
   {% elsif page.cover and page.cover != '' %}<div class="wrap"><img class="page-cover" src="{{ page.cover | relative_url }}" alt=""></div>{% endif %}
 
   <div class="wrap story">{{ content }}
     {% if page.album and page.album != '' %}<p><a class="button" href="{{ page.album | escape }}">Open the full photo album</a></p>{% endif %}
   </div>
+
+  {% for s in page.stops %}<section class="wrap stop" id="stop-{{ forloop.index }}">
+    <h2>{{ s.title | escape }}</h2>
+    {% if s.location and s.location != '' or s.date and s.date != '' %}<p class="meta">{{ s.location | escape }}{% if s.date and s.date != '' %}{% if s.location and s.location != '' %}, {% endif %}{% include when.html date=s.date day=true %}{% endif %}</p>{% endif %}
+    {% if s.text and s.text != '' %}<div class="story">{{ s.text | markdownify }}</div>{% endif %}
+    {% if s.photos.size > 0 %}{% include slideshow.html photos=s.photos title=s.title lazy=true %}{% endif %}
+    {% if s.videos.size > 0 %}{% assign stop_number = forloop.index %}<div class="videos">{% for v in s.videos %}{% capture n %}{{ stop_number }}-{{ forloop.index }}{% endcapture %}{% include video.html url=v n=n %}{% endfor %}</div>{% endif %}
+  </section>{% endfor %}
 
   {% if stops.size > 0 %}<section class="wrap">
     <h2>Stops</h2>
@@ -43,3 +55,4 @@ layout: default
   {% endif %}
   <p class="wrap"><a class="button" href="{{ '/memories/' | relative_url }}">All memories</a></p>
 </article>
+<script src="{{ '/assets/slideshow.js' | relative_url }}" defer></script>

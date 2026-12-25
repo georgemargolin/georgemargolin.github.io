@@ -36,6 +36,8 @@ collections:
     label_singular: Memory
     folder: _memories
     create: true
+    # The preview loads every photo at full size and does not look like the real page.
+    editor: { preview: false }
     slug: "{{year}}-{{title}}"
     summary: "{{title}} ({{date | date('YYYY')}})"
     view_groups:
@@ -45,23 +47,47 @@ collections:
       - { name: title, label: Name, widget: string }
       - { name: date, label: Date, hint: "If you only know the year, pick January 1.", widget: datetime, type: date, format: YYYY-MM-DD }
       - { name: location, label: Place, widget: string, required: false, hint: "For example: Rome, Italy" }
-      - { name: part_of, label: Part of a longer trip, widget: relation, collection: memories, value_field: '{{slug}}', search_fields: [title], display_fields: [title, date], required: false, hint: "For a stop on a cruise or tour: choose the main trip. Otherwise leave empty." }
-      - { name: stop, label: Stop number, widget: number, value_type: int, min: 1, required: false, hint: "Order of this stop within the longer trip: 1, 2, 3" }
       - { name: cover, label: Cover photo, widget: image, required: false, media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }, hint: "Shown on the Memories page. If empty, the first photo is used." }
       - name: photos
         label: Photos
         widget: image
         multiple: true
         required: false
-        hint: You can select many photos at once.
+        hint: "Select a whole folder at once: click one photo, then press Ctrl+A. For a trip with stops, add photos to each stop below instead."
         media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }
         fields:
           - src
           - { name: caption, label: Caption }
       - { name: videos, label: Videos, label_singular: Video, widget: list, required: false, hint: Paste YouTube or Vimeo links, field: { name: url, label: Link, widget: string } }
+      - name: stops
+        label: Stops
+        label_singular: Stop
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{title}}"
+        hint: For a cruise or tour. Drag stops to change their order.
+        fields:
+          - { name: title, label: Name, widget: string, hint: "For example: Athens" }
+          - { name: date, label: Date, widget: datetime, type: date, format: YYYY-MM-DD, required: false }
+          - { name: location, label: Place, widget: string, required: false, hint: "For example: Greece" }
+          - { name: text, label: Story, widget: markdown, required: false }
+          - name: photos
+            label: Photos
+            widget: image
+            multiple: true
+            required: false
+            hint: "Select a whole folder at once: click one photo, then press Ctrl+A."
+            media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }
+            fields:
+              - src
+              - { name: caption, label: Caption }
+          - { name: videos, label: Videos, label_singular: Video, widget: list, required: false, hint: Paste YouTube or Vimeo links, field: { name: url, label: Link, widget: string } }
       - { name: album, label: Google Photos album link, widget: string, required: false }
       - { name: published, label: Show on the website, widget: boolean, default: true, required: false }
       - { name: body, label: Story, widget: markdown, required: false }
+      - { name: part_of, label: Main trip (older cruises only), widget: relation, collection: memories, value_field: '{{slug}}', search_fields: [title], display_fields: [title, date], required: false, hint: "Cruises from the old website keep each stop as its own memory. For new trips, leave empty and use Stops." }
+      - { name: stop, label: Stop number (older cruises only), widget: number, value_type: int, min: 1, required: false, hint: "Order of this stop within the longer trip: 1, 2, 3" }
 
   - name: pages
     label: Home page

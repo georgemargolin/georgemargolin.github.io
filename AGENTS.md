@@ -2,7 +2,7 @@
 
 Static Jekyll site. GitHub Pages builds `main` itself (Jekyll 3.10, no Actions), so only GitHub Pages' supported plugins work.
 
-- `_memories/<year>-<name>.md`: one file per memory (trip, birthday, reunion). A stop on a longer trip has `part_of: <main trip's file name>` and `stop: <number>`.
+- `_memories/<year>-<name>.md`: one file per memory (trip, birthday, reunion). A longer trip lists its `stops`, each with its own photos and videos, and they all show on one page. Cruises imported from the old site instead have one file per stop, with `part_of: <main trip's file name>` and `stop: <number>`.
 - Their photos live in the S3 bucket `georgemargolin-photos`, not in git. `photos/family/` holds only the home page pictures.
 - `infra/setup.sh`: creates the bucket, the thumbnail Lambda (`photos/x` to `thumbs/x`) and George's bucket-only key. Safe to rerun.
 - `_data/home.yml`: home page text and family list.
