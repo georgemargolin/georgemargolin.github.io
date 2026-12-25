@@ -19,4 +19,4 @@ defaults:
   - scope: { path: admin }
     values: { sitemap: false }
 
-exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, infra]
+exclude: [README.md, MISSING.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, infra]
