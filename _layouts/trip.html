@@ -1,37 +1,39 @@
 ---
 layout: default
 ---
-{%- assign cover = page.cover | default: page.photos[0].src -%}
+{%- assign stops = site.trips | where: 'part_of', page.slug | sort: 'stop' -%}
+{%- if page.part_of and page.part_of != '' -%}
+  {%- assign parent = site.trips | where: 'slug', page.part_of | first -%}
+  {%- assign siblings = site.trips | where: 'part_of', page.part_of | sort: 'stop' -%}
+{%- endif -%}
 <article>
   <header class="trip-head wrap">
+    {% if parent %}<p class="meta"><a href="{{ parent.url | relative_url }}">{{ parent.title | escape }}</a></p>{% endif %}
     <h1>{{ page.title | escape }}</h1>
-    <p class="meta">{% if page.location and page.location != '' %}{{ page.location | escape }}, {% endif %}{{ page.date | date: "%B %Y" }}</p>
+    <p class="meta">{% if page.location and page.location != '' %}{{ page.location | escape }}, {% endif %}{% if parent %}{{ page.date | date: "%B %-d, %Y" }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}</p>
   </header>
-  {% if cover %}<div class="wrap"><img class="trip-cover" src="{{ cover | relative_url }}" alt=""></div>{% endif %}
+
+  {% if siblings.size > 1 %}<nav class="wrap stops" aria-label="Stops on this trip">
+    {% for s in siblings %}<a href="{{ s.url | relative_url }}"{% if s.url == page.url %} aria-current="page"{% endif %}>{{ s.title | escape }}</a>{% endfor %}
+  </nav>{% endif %}
+
+  {% if page.photos.size > 0 %}{% include slideshow.html %}
+  {% elsif page.cover and page.cover != '' %}<div class="wrap"><img class="trip-cover" src="{{ page.cover | relative_url }}" alt=""></div>{% endif %}
+
   <div class="wrap story">{{ content }}
     {% if page.album and page.album != '' %}<p><a class="button" href="{{ page.album | escape }}">Open the full photo album</a></p>{% endif %}
   </div>
 
-  {% if page.photos.size > 0 %}
-  <section class="wrap">
-    <h2>Photos</h2>
-    <ul class="gallery">
-      {% for p in page.photos %}{% assign src = p.src | default: p %}
-      <li><a href="{{ src | relative_url }}" data-caption="{{ p.caption | escape }}">
-        <img src="{{ src | relative_url }}" alt="{{ p.caption | default: page.title | escape }}" loading="lazy">
-        {% if p.caption and p.caption != '' %}<span>{{ p.caption | escape }}</span>{% endif %}
+  {% if stops.size > 0 %}<section class="wrap">
+    <h2>Stops</h2>
+    <ul class="cards small">{% for s in stops %}{% assign c = s.cover | default: s.photos[0].src %}
+      <li><a class="card" href="{{ s.url | relative_url }}">
+        <span class="card-photo">{% if c %}{% include thumb.html src=c alt="" %}{% endif %}</span>
+        <strong>{{ s.title | escape }}</strong>
+        <span class="meta">{{ s.date | date: "%B %-d" }}, {{ s.photos.size }} photos</span>
       </a></li>{% endfor %}
     </ul>
-  </section>
-  <dialog class="viewer" aria-label="Photo viewer">
-    <img alt="">
-    <p aria-live="polite"><span data-text></span> <span data-count></span></p>
-    <button data-go="-1" aria-label="Previous photo">‹</button>
-    <button data-go="1" aria-label="Next photo">›</button>
-    <button data-close aria-label="Close">×</button>
-  </dialog>
-  <script src="{{ '/assets/gallery.js' | relative_url }}" defer></script>
-  {% endif %}
+  </section>{% endif %}
 
   {% if page.videos.size > 0 %}
   <section class="wrap">

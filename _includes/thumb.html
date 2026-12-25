@@ -1,0 +1,3 @@
+{%- comment -%} Small version of a photo stored in S3 (made by infra/thumbnails). Falls back to the full photo. {%- endcomment -%}
+{%- assign full = include.src | relative_url -%}
+<img src="{% if full contains '.amazonaws.com/photos/' %}{{ full | replace: '.amazonaws.com/photos/', '.amazonaws.com/thumbs/' }}{% else %}{{ full }}{% endif %}" onerror="this.onerror=null;this.src='{{ full }}'" alt="{{ include.alt | escape }}" loading="lazy">

@@ -2,7 +2,9 @@
 
 Static Jekyll site. GitHub Pages builds `main` itself (Jekyll 3.10, no Actions), so only GitHub Pages' supported plugins work.
 
-- `_trips/<year>-<name>.md`: one file per trip. Photos are in `photos/<same name>/`.
+- `_trips/<year>-<name>.md`: one file per trip. A stop on a longer trip has `part_of: <main trip's file name>` and `stop: <number>`.
+- Trip photos live in the S3 bucket `georgemargolin-photos`, not in git. `photos/family/` holds only the home page portraits.
+- `infra/setup.sh`: creates the bucket, the thumbnail Lambda (`photos/x` to `thumbs/x`) and George's bucket-only key. Safe to rerun.
 - `_data/home.yml`: home page text and family list.
 - `admin/config.yml`: the Sveltia CMS form George uses. If you add or rename a field in the templates, change it here too.
 - `old/`: the original hand-made site. Keep it unchanged, because its URLs are still live.
@@ -11,6 +13,10 @@ Static Jekyll site. GitHub Pages builds `main` itself (Jekyll 3.10, no Actions),
 
 - The CMS saves empty optional fields as `''`, which Liquid treats as true. Check `{% if x and x != '' %}`.
 - `admin/index.html` pins the CMS version with an integrity hash because the page handles a GitHub token. Update both together.
+- Removing a photo from a trip does not delete it from S3.
+- The S3 key ID in `admin/config.yml` is meant to be public. The secret key must never be committed.
+- The bucket only accepts browser uploads from the live site and `http://localhost:4000`.
+- `where_exp` has no `or` in GitHub Pages' Jekyll, and `blank` is a reserved word in Liquid.
 - The CMS commits straight to `main`. Pull before starting work.
 - This repo is public. Do not add phone numbers, email addresses or tokens.
 

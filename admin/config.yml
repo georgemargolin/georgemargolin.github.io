@@ -12,12 +12,21 @@ slug:
   encoding: ascii
   clean_accents: true
 
+# Trip photos go to S3 (see infra/setup.sh). The secret key is typed in by the editor, never stored here.
 # Photos are shrunk in the browser before upload, which also strips location data.
 media_libraries:
   all:
     slugify_filename: true
+    # A random ending, so a second IMG_001.jpg can never replace the first.
+    filename_template: '{{filename}}-{{uuid_short}}'
     transformations:
       raster_image: { format: webp, quality: 80, width: 2000, height: 2000 }
+  aws_s3:
+    label: Trip photos
+    access_key_id: AKIA6ODVAQ7QPYZ7AQPF
+    bucket: georgemargolin-photos
+    region: us-east-1
+    prefix: photos/
   stock_assets:
     providers: []
 
@@ -28,21 +37,24 @@ collections:
     folder: _trips
     create: true
     slug: "{{year}}-{{title}}"
-    media_folder: "/photos/{{slug}}"
-    public_folder: "/photos/{{slug}}"
     summary: "{{title}} ({{date | date('YYYY')}})"
+    view_groups:
+      - { label: Longer trip, field: part_of }
     sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
     fields:
       - { name: title, label: Trip name, widget: string }
       - { name: date, label: Date of the trip, widget: datetime, type: date, format: YYYY-MM-DD }
       - { name: location, label: Place, widget: string, required: false, hint: "For example: Rome, Italy" }
-      - { name: cover, label: Cover photo, widget: image, required: false, hint: "Shown on the Trips page. If empty, the first photo is used." }
+      - { name: part_of, label: Part of a longer trip, widget: relation, collection: trips, value_field: '{{slug}}', search_fields: [title], display_fields: [title, date], required: false, hint: "For a stop on a cruise or tour: choose the main trip. Otherwise leave empty." }
+      - { name: stop, label: Stop number, widget: number, value_type: int, min: 1, required: false, hint: "Order of this stop within the longer trip: 1, 2, 3" }
+      - { name: cover, label: Cover photo, widget: image, required: false, media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }, hint: "Shown on the Trips page. If empty, the first photo is used." }
       - name: photos
         label: Photos
         widget: image
         multiple: true
         required: false
         hint: You can select many photos at once.
+        media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }
         fields:
           - src
           - { name: caption, label: Caption }

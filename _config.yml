@@ -21,4 +21,4 @@ defaults:
   - scope: { path: old }
     values: { sitemap: false }
 
-exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock]
+exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, infra]

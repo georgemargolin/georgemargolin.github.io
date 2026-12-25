@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign home = site.data.home -%}
-{%- assign trips = site.trips | sort: 'date' | reverse -%}
+{%- assign trips = site.trips | where_exp: 't', "t.part_of == nil" -%}{%- assign unset = site.trips | where_exp: 't', "t.part_of == ''" -%}{%- assign trips = trips | concat: unset | sort: 'date' | reverse -%}
 <section class="hero wrap">
   <img src="{{ home.hero | relative_url }}" alt="">
   <div>
