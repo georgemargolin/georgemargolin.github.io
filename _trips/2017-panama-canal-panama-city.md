@@ -5,13 +5,13 @@ location: "Panama"
 part_of: 2017-panama-canal
 stop: 6
 photos:
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac1.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac1-up.webp
     caption: "George Washington Goethals memorial at the Panama Canal Administration Building, consisting on a marble monolith and a fountain. Panama City, Balboa, Panama"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac2.webp
     caption: "Boarding to tender 'Hudson'"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac3.webp
     caption: "Leaving 'Zuiderdam'"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac4.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac4-up.webp
     caption: "Leaving 'Zuiderdam'"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac5.webp
     caption: "M.S. 'Zuiderdam'"
@@ -39,7 +39,7 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac17.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac18.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac18-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac19.webp
     caption: ""
@@ -59,9 +59,9 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac27.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac28.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac28-up.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac29.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac29-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac30.webp
     caption: ""
@@ -77,17 +77,17 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac36.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac37.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac37-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac38.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac39.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac40.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac40-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac41.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac42.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac42-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac43.webp
     caption: ""
@@ -109,15 +109,15 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac52.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac53.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac53-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac54.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac55.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac56.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac56-up.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac57.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac57-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-city/pac58.webp
     caption: ""

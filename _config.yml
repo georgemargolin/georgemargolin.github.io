@@ -18,7 +18,5 @@ defaults:
     values: { layout: trip }
   - scope: { path: admin }
     values: { sitemap: false }
-  - scope: { path: old }
-    values: { sitemap: false }
 
 exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, infra]

@@ -25,7 +25,7 @@ photos:
     caption: "First chamber of Gatun locks"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan10.webp
     caption: "Locomotive \"mules\" keeping ship in position while it passes through the locks"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan11.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan11-up.webp
     caption: "Locomotive \"mule\" goes up and down"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan12.webp
     caption: "Inside the first chamber of Gatun locks"
@@ -37,7 +37,7 @@ photos:
     caption: "Locomotive \"mule\" goes up and down"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan16.webp
     caption: "Everybody watching..."
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan17.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan17-up.webp
     caption: "Second chamber of Gatun locks"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan18.webp
     caption: "Ship is raising in the second chamber"
@@ -45,15 +45,15 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan20.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan21.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan21-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan22.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan23.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan24.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan24-up.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan25.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan25-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan26.webp
     caption: ""
@@ -61,7 +61,7 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan28.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan30.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan30-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan29.webp
     caption: ""
@@ -79,11 +79,11 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan37.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan38.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan38-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan39.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan40.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan40-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan41.webp
     caption: ""
@@ -111,7 +111,7 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan53.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan54.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan54-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-panama-canal/pan55.webp
     caption: ""

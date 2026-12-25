@@ -3,11 +3,11 @@
 Static Jekyll site. GitHub Pages builds `main` itself (Jekyll 3.10, no Actions), so only GitHub Pages' supported plugins work.
 
 - `_trips/<year>-<name>.md`: one file per trip. A stop on a longer trip has `part_of: <main trip's file name>` and `stop: <number>`.
-- Trip photos live in the S3 bucket `georgemargolin-photos`, not in git. `photos/family/` holds only the home page portraits.
+- Trip photos live in the S3 bucket `georgemargolin-photos`, not in git. `photos/family/` holds only the home page pictures.
 - `infra/setup.sh`: creates the bucket, the thumbnail Lambda (`photos/x` to `thumbs/x`) and George's bucket-only key. Safe to rerun.
 - `_data/home.yml`: home page text and family list.
 - `admin/config.yml`: the Sveltia CMS form George uses. If you add or rename a field in the templates, change it here too.
-- `old/`: the original hand-made site. Keep it unchanged, because its URLs are still live.
+- The original hand-made pages (`old/`) were removed. They are in git history before the redesign, and the full old site is at https://georgemargolin.x10host.com.
 
 ## Things to know
 

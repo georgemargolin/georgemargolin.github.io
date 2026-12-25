@@ -17,9 +17,9 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos6.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos7.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos7-up.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos8.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos8-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos9.webp
     caption: ""
@@ -59,7 +59,7 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos27.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos28.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos28-up.webp
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-limon/cos29.webp
     caption: ""

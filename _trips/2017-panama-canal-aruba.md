@@ -47,11 +47,11 @@ photos:
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru21.webp
     caption: "Passage"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru22.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru22-up.webp
     caption: "Willem III Tower"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru23.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru23-up.webp
     caption: "Armenian Church"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru24.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru24-up.webp
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru25.webp
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
@@ -59,11 +59,11 @@ photos:
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru27.webp
     caption: "Armenian Church"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru28.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru28-up.webp
     caption: "Armenian Church"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru29.webp
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru30.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru30-up.webp
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-aruba/aru31.webp
     caption: "Farrokh \"Freddie\" Mercury was a British singer, songwriter and record producer, known as the lead vocalist of the rock band Queen."

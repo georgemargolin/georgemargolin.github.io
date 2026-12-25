@@ -13,7 +13,7 @@ photos:
     caption: "On the board of 'Zuiderdam' at Fort Lauderdale's Port Everglades"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll4.webp
     caption: "On the board of 'Zuiderdam' at Fort Lauderdale's Port Everglades"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll6.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll6-up.webp
     caption: "On the board of 'Zuiderdam' at Fort Lauderdale's Port Everglades"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll1.webp
     caption: "On the board of 'Zuiderdam' at Fort Lauderdale's Port Everglades"
@@ -23,7 +23,7 @@ photos:
     caption: "On the board of 'Zuiderdam' at Fort Lauderdale's Port Everglades"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll10.webp
     caption: "Deck 4"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll11.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll11-up.webp
     caption: "Deck 4"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll12.webp
     caption: "Departure. Halmos College of Natural Sciences and Oceanography at Nova Southeastern Univercity at the background."
@@ -39,7 +39,7 @@ photos:
     caption: "At sea"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll18.webp
     caption: "At open sea"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll19.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll19-up.webp
     caption: "Pilot leaving"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-fort-lauderdale/fll20.webp
     caption: "The first visit of Lido restaurant"

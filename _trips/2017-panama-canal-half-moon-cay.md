@@ -5,9 +5,9 @@ location: "Bahamas"
 part_of: 2017-panama-canal
 stop: 2
 photos:
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag1.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag1-up.webp
     caption: "On the board of 'Zuiderdam'"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag2.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag2-up.webp
     caption: "Boarding to tender 'Hudson'"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag3.webp
     caption: "Leaving 'Zuiderdam'"
@@ -29,7 +29,7 @@ photos:
     caption: "At the beach"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag12.webp
     caption: "At the beach"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag13.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag13-up.webp
     caption: "At the beach"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag14.webp
     caption: "At the beach"
@@ -39,7 +39,7 @@ photos:
     caption: "Restaurant near the beach"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag17.webp
     caption: "Restaurant near the beach"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag18.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag18-up.webp
     caption: "Restaurant near the beach"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag19.webp
     caption: "Restaurant near the beach."
@@ -57,11 +57,11 @@ photos:
     caption: "At the beach"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag26.webp
     caption: "At the beach"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag27.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag27-up.webp
     caption: "I wish I could stay here forever"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag28.webp
     caption: "I wish I could stay here forever"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag30.webp
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag30-up.webp
     caption: "Local church"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-panama-canal-half-moon-cay/bag29.webp
     caption: "Local church"
