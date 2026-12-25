@@ -1,0 +1,19 @@
+{%- comment -%} Turns a pasted YouTube or Vimeo link into a player. Other links stay plain links. {%- endcomment -%}
+{%- assign u = include.url | strip -%}
+{%- assign src = nil -%}
+{%- if u contains 'vimeo.com/' -%}
+  {%- assign id = u | split: '?' | first | split: '/' | last -%}
+  {%- assign src = 'https://player.vimeo.com/video/' | append: id -%}
+{%- elsif u contains 'youtu' -%}
+  {%- if u contains 'v=' -%}
+    {%- assign id = u | split: 'v=' | last | split: '&' | first | split: '#' | first -%}
+  {%- else -%}
+    {%- assign id = u | split: '?' | first | split: '/' | last -%}
+  {%- endif -%}
+  {%- assign src = 'https://www.youtube-nocookie.com/embed/' | append: id -%}
+{%- endif -%}
+{%- if src -%}
+<iframe src="{{ src | escape }}" title="Video {{ include.n }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+{%- else -%}
+<a href="{{ u | escape }}">{{ u | escape }}</a>
+{%- endif -%}

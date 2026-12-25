@@ -1,0 +1,90 @@
+backend:
+  name: github
+  repo: georgemargolin/georgemargolin.github.io
+  branch: main
+  auth_methods: [token]
+
+site_url: https://georgemargolin.github.io
+media_folder: photos
+public_folder: /photos
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+# Photos of memories go to S3 (see infra/setup.sh). The secret key is typed in by the editor, never stored here.
+# Photos are shrunk in the browser before upload, which also strips location data.
+media_libraries:
+  all:
+    slugify_filename: true
+    # A random ending, so a second IMG_001.jpg can never replace the first.
+    filename_template: '{{filename}}-{{uuid_short}}'
+    transformations:
+      raster_image: { format: webp, quality: 80, width: 2000, height: 2000 }
+  aws_s3:
+    label: Photo storage
+    access_key_id: AKIA6ODVAQ7QPYZ7AQPF
+    bucket: georgemargolin-photos
+    region: us-east-1
+    prefix: photos/
+  stock_assets:
+    providers: []
+
+collections:
+  - name: memories
+    label: Memories
+    label_singular: Memory
+    folder: _memories
+    create: true
+    slug: "{{year}}-{{title}}"
+    summary: "{{title}} ({{date | date('YYYY')}})"
+    view_groups:
+      - { label: Longer trip, field: part_of }
+    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    fields:
+      - { name: title, label: Name, widget: string }
+      - { name: date, label: Date, hint: "If you only know the year, pick January 1.", widget: datetime, type: date, format: YYYY-MM-DD }
+      - { name: location, label: Place, widget: string, required: false, hint: "For example: Rome, Italy" }
+      - { name: part_of, label: Part of a longer trip, widget: relation, collection: memories, value_field: '{{slug}}', search_fields: [title], display_fields: [title, date], required: false, hint: "For a stop on a cruise or tour: choose the main trip. Otherwise leave empty." }
+      - { name: stop, label: Stop number, widget: number, value_type: int, min: 1, required: false, hint: "Order of this stop within the longer trip: 1, 2, 3" }
+      - { name: cover, label: Cover photo, widget: image, required: false, media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }, hint: "Shown on the Memories page. If empty, the first photo is used." }
+      - name: photos
+        label: Photos
+        widget: image
+        multiple: true
+        required: false
+        hint: You can select many photos at once.
+        media_libraries: { default: false, aws_s3: { prefix: 'photos/{{year}}-{{fields.title}}/' } }
+        fields:
+          - src
+          - { name: caption, label: Caption }
+      - { name: videos, label: Videos, label_singular: Video, widget: list, required: false, hint: Paste YouTube or Vimeo links, field: { name: url, label: Link, widget: string } }
+      - { name: album, label: Google Photos album link, widget: string, required: false }
+      - { name: published, label: Show on the website, widget: boolean, default: true, required: false }
+      - { name: body, label: Story, widget: markdown, required: false }
+
+  - name: pages
+    label: Home page
+    files:
+      - name: home
+        label: Home page
+        file: _data/home.yml
+        media_folder: /photos/family
+        public_folder: /photos/family
+        fields:
+          - { name: name, label: Name, widget: string }
+          - { name: tagline, label: Line under the name, widget: string }
+          - { name: hero, label: Big photo, widget: image }
+          - { name: about_title, label: About heading, widget: string }
+          - { name: about, label: About text, widget: markdown }
+          - { name: about_photo, label: About photo, widget: image, required: false }
+          - name: family
+            label: Family
+            label_singular: Person
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: photo, label: Photo, widget: image }
+              - { name: text, label: Description, widget: string, required: false }
+              - { name: link, label: Website, widget: string, required: false }

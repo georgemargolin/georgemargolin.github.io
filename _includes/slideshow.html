@@ -1,0 +1,18 @@
+{%- assign first = page.photos[0] -%}
+<section class="wrap slideshow" aria-label="Photo slideshow">
+  <dialog class="stage" open aria-label="Photos">
+    <img src="{{ first.src | relative_url }}" alt="{{ first.caption | default: page.title | escape }}">
+    <button class="arrow" data-go="-1" aria-label="Previous photo">‹</button>
+    <button class="arrow" data-go="1" aria-label="Next photo">›</button>
+    <div class="bar">
+      <button data-play>Play</button>
+      <p><span data-text>{{ first.caption | escape }}</span></p>
+      <span data-count>1 / {{ page.photos.size }}</span>
+      <button data-full>Full screen</button>
+    </div>
+  </dialog>
+  <ul class="strip">
+    {% for p in page.photos %}<li><a href="{{ p.src | relative_url }}" data-caption="{{ p.caption | escape }}" aria-label="Photo {{ forloop.index }}{% if p.caption and p.caption != '' %}: {{ p.caption | escape }}{% endif %}"{% if forloop.first %} aria-current="true"{% endif %}>{% include thumb.html src=p.src alt="" %}</a></li>{% endfor %}
+  </ul>
+</section>
+<script src="{{ '/assets/slideshow.js' | relative_url }}" defer></script>

@@ -1,0 +1,22 @@
+title: George Margolin
+description: Travels, memories and family of George Margolin
+url: https://georgemargolin.github.io
+timezone: America/New_York
+future: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  memories:
+    output: true
+    permalink: /memories/:name/
+
+defaults:
+  - scope: { path: "", type: memories }
+    values: { layout: memory }
+  - scope: { path: admin }
+    values: { sitemap: false }
+
+exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock, infra]
