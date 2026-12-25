@@ -1,0 +1,3 @@
+{%- comment -%}January 1 means "only the year is known".{%- endcomment -%}
+{%- assign md = include.date | date: '%m-%d' -%}
+{%- if md == '01-01' -%}{{ include.date | date: '%Y' }}{%- elsif include.day -%}{{ include.date | date: '%B %-d, %Y' }}{%- else -%}{{ include.date | date: '%B %Y' }}{%- endif -%}

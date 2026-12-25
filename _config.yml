@@ -1,5 +1,5 @@
 title: George Margolin
-description: Trips, photos and family of George Margolin
+description: Travels, memories and family of George Margolin
 url: https://georgemargolin.github.io
 timezone: America/New_York
 future: true
@@ -9,13 +9,13 @@ plugins:
   - jekyll-sitemap
 
 collections:
-  trips:
+  memories:
     output: true
-    permalink: /trips/:name/
+    permalink: /memories/:name/
 
 defaults:
-  - scope: { path: "", type: trips }
-    values: { layout: trip }
+  - scope: { path: "", type: memories }
+    values: { layout: memory }
   - scope: { path: admin }
     values: { sitemap: false }
 

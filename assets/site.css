@@ -43,8 +43,8 @@ section.hero{margin-top:.5rem}
 .family img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-bottom:.6rem}
 .family .meta{line-height:1.4}
 .map{width:100%;height:22rem;border:0;border-radius:12px;background:var(--tint)}
-.trip-head{padding-block:.75rem 1rem}.trip-head h1{margin-bottom:.3rem;font-size:clamp(2rem,5vw,3rem)}.trip-head p{margin:0;font-size:1.1rem}
-.trip-cover{width:100%;max-height:34rem;object-fit:cover;border-radius:16px}
+.page-head{padding-block:.75rem 1rem}.page-head h1{margin-bottom:.3rem;font-size:clamp(2rem,5vw,3rem)}.page-head p{margin:0;font-size:1.1rem}
+.page-cover{width:100%;max-height:34rem;object-fit:cover;border-radius:16px}
 .story{margin-top:2rem}.story>*{max-width:68ch}
 .button{display:inline-block;padding:.65rem 1.2rem;border:2px solid var(--accent);border-radius:10px;font-weight:600;text-decoration:none}
 .button:hover{background:var(--accent);color:var(--bg)}

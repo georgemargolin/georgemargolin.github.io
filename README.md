@@ -13,27 +13,29 @@ Live at https://georgemargolin.github.io. Edit it at https://georgemargolin.gith
 5. Click **Generate token** and copy it. Treat it like a password: never email it or share it.
 6. Open the [edit page](https://georgemargolin.github.io/admin/), click **Sign In Using Access Token** and paste it.
 
-7. The first time you add photos, a box asks for the **Trip photos API Key**. Paste the photo key Eugene gave you.
+7. The first time you add photos, a box asks for the **Photo storage API Key**. Paste the photo key Eugene gave you.
 
 The browser remembers both. When the GitHub token expires, repeat steps 1 to 6.
 
-### Add a trip
+### Add a memory
 
-1. Click **Trips**, then **New**.
-2. Fill in the trip name and date first. They are used to name the photo folder.
+A memory is a trip, birthday, reunion or anything else worth keeping.
+
+1. Click **Memories**, then **New**.
+2. Fill in the name and date first. They are used to name the photo folder.
 3. Under **Photos**, click **Browse**, then **Upload**. Select as many photos as you like, then click **Insert**.
 4. Type a caption under any photo.
 5. Click **Save**. The new page appears on the website in a minute or two.
 
-To work on a trip before showing it, turn off **Show on the website**.
+To work on a memory before showing it, turn off **Show on the website**.
 
 ### Trips with several stops
 
-For a cruise or tour, first save the main trip with just a name, date and cover photo. Then add each stop as its own trip: choose the main trip under **Part of a longer trip** and give it a **Stop number**.
+For a cruise or tour, first save the main trip with just a name, date and cover photo. Then add each stop as its own memory: choose the main trip under **Part of a longer trip** and give it a **Stop number**.
 
-### Change an old trip
+### Change an old memory
 
-Click **Trips** and then the trip. Each photo has buttons to move, replace or remove it. Click **Save** when done.
+Click **Memories** and then the one you want. Each photo has buttons to move, replace or remove it. Click **Save** when done.
 
 ### Change the home page
 

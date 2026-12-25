@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign home = site.data.home -%}
-{%- assign trips = site.trips | where_exp: 't', "t.part_of == nil" -%}{%- assign unset = site.trips | where_exp: 't', "t.part_of == ''" -%}{%- assign trips = trips | concat: unset | sort: 'date' | reverse -%}
+{%- assign memories = site.memories | where_exp: 't', "t.part_of == nil" -%}{%- assign unset = site.memories | where_exp: 't', "t.part_of == ''" -%}{%- assign memories = memories | concat: unset | sort: 'date' | reverse -%}
 <section class="hero wrap">
   <img src="{{ home.hero | relative_url }}" alt="">
   <div>
@@ -12,8 +12,8 @@ layout: default
 </section>
 
 <section class="wrap">
-  <div class="row"><h2>Recent trips</h2><a href="{{ '/trips/' | relative_url }}">All trips</a></div>
-  <ul class="cards">{% for t in trips limit: 6 %}{% include trip-card.html trip=t %}{% endfor %}</ul>
+  <div class="row"><h2>Recent memories</h2><a href="{{ '/memories/' | relative_url }}">All memories</a></div>
+  <ul class="cards">{% for t in memories limit: 6 %}{% include memory-card.html memory=t %}{% endfor %}</ul>
 </section>
 
 <section class="wrap about" id="about">

@@ -1,0 +1,11 @@
+{%- assign memory = include.memory -%}
+{%- assign cover = memory.cover | default: memory.photos[0].src -%}
+{%- assign stops = site.memories | where: 'part_of', memory.slug -%}
+{%- unless cover -%}{%- assign first = stops | sort: 'stop' | first -%}{%- assign cover = first.photos[0].src -%}{%- endunless -%}
+<li data-search="{{ memory.title | escape }} {{ memory.location | escape }} {{ memory.date | date: '%Y' }} {% for s in stops %}{{ s.title | escape }} {{ s.location | escape }} {% endfor %}">
+  <a class="card" href="{{ memory.url | relative_url }}">
+    <span class="card-photo">{% if cover %}{% include thumb.html src=cover alt="" %}{% endif %}</span>
+    <strong>{{ memory.title | escape }}</strong>
+    <span class="meta">{% if memory.location and memory.location != '' %}{{ memory.location | escape }}, {% endif %}{% include when.html date=memory.date %}{% if stops.size > 0 %}, {{ stops.size }} stops{% endif %}</span>
+  </a>
+</li>

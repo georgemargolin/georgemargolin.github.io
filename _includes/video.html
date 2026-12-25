@@ -13,7 +13,7 @@
   {%- assign src = 'https://www.youtube-nocookie.com/embed/' | append: id -%}
 {%- endif -%}
 {%- if src -%}
-<iframe src="{{ src | escape }}" title="Trip video {{ include.n }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="{{ src | escape }}" title="Video {{ include.n }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 {%- else -%}
 <a href="{{ u | escape }}">{{ u | escape }}</a>
 {%- endif -%}
