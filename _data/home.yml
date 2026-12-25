@@ -1,0 +1,38 @@
+name: George Margolin
+tagline: World explorer, father and grandfather
+hero: /photos/2008-niagara-falls/niag54.jpg
+about_title: Welcome to our family!
+about: |-
+  Currently, we are 3 Margolins, 5 Rotaches, and 1 Sokolov.
+
+  Our family hails from Saint Petersburg, Russia and moved to New York City. Our first wave of immigrants came in August of 1995.
+
+  We currently reside in different parts of New Jersey. We enjoy family gatherings, discussing business ideas, and "constructive" criticism.
+about_photo: /photos/family/family.jpg
+family:
+  - name: George
+    photo: /photos/family/george.jpg
+    text: Patriarch and backbone of the family
+  - name: Valentina
+    photo: /photos/family/valentina.jpg
+    text: Commander in Chief
+  - name: Natasha
+    photo: /photos/family/natasha.jpg
+    text: Family shrink and free spirit
+  - name: Olga
+    photo: /photos/family/olga.jpg
+  - name: Vova
+    photo: /photos/family/vova.jpg
+  - name: Eugene
+    photo: /photos/family/eugene.jpg
+    text: Innovator and adventure seeker
+    link: https://eugsokolov.github.io/
+  - name: Anton
+    photo: /photos/family/anton.jpg
+  - name: Liz
+    photo: /photos/family/liz.jpg
+  - name: Julia
+    photo: /photos/family/julia.jpg
+  - name: Mocha
+    photo: /photos/family/mocha.jpg
+    text: Ball rescuer and loves everyone

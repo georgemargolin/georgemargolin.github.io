@@ -1,0 +1,15 @@
+---
+layout: default
+title: Trips
+permalink: /trips/
+---
+{%- assign years = site.trips | sort: 'date' | reverse | group_by_exp: 't', "t.date | date: '%Y'" -%}
+<div class="wrap">
+  <h1>Trips</h1>
+  {% for y in years %}
+  <section class="year">
+    <h2>{{ y.name }}</h2>
+    <ul class="cards">{% for t in y.items %}{% include trip-card.html trip=t %}{% endfor %}</ul>
+  </section>
+  {% endfor %}
+</div>

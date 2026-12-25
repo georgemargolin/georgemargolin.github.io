@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign home = site.data.home -%}
+{%- assign trips = site.trips | sort: 'date' | reverse -%}
+<section class="hero wrap">
+  <img src="{{ home.hero | relative_url }}" alt="">
+  <div>
+    <h1>{{ home.name | escape }}</h1>
+    <p>{{ home.tagline | escape }}</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="row"><h2>Recent trips</h2><a href="{{ '/trips/' | relative_url }}">All trips</a></div>
+  <ul class="cards">{% for t in trips limit: 6 %}{% include trip-card.html trip=t %}{% endfor %}</ul>
+</section>
+
+<section class="wrap about" id="about">
+  <div>
+    <h2>{{ home.about_title | escape }}</h2>
+    {{ home.about | markdownify }}
+  </div>
+  {% if home.about_photo and home.about_photo != '' %}<img src="{{ home.about_photo | relative_url }}" alt="The family together" loading="lazy">{% endif %}
+</section>
+
+<section class="wrap" id="family">
+  <h2>Our family</h2>
+  <ul class="family">
+    {% for f in home.family %}<li>
+      <img src="{{ f.photo | relative_url }}" alt="" loading="lazy">
+      <strong>{% if f.link and f.link != '' %}<a href="{{ f.link | escape }}">{{ f.name | escape }}</a>{% else %}{{ f.name | escape }}{% endif %}</strong>
+      {% if f.text and f.text != '' %}<span class="meta">{{ f.text | escape }}</span>{% endif %}
+    </li>{% endfor %}
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>Where we are</h2>
+  <iframe class="map" title="Map of our neighborhood in Parlin, New Jersey" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3035.840729826542!2d-74.27171308756289!3d40.45666197859065!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c3cb98b7c00d93%3A0xe7745914ebf3144c!2sSpinnaker%20Pointe%20Clubhouse!5e0!3m2!1sen!2sus" allowfullscreen></iframe>
+</section>

@@ -1,0 +1,24 @@
+title: George Margolin
+description: Trips, photos and family of George Margolin
+url: https://georgemargolin.github.io
+timezone: America/New_York
+future: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  trips:
+    output: true
+    permalink: /trips/:name/
+
+defaults:
+  - scope: { path: "", type: trips }
+    values: { layout: trip }
+  - scope: { path: admin }
+    values: { sitemap: false }
+  - scope: { path: old }
+    values: { sitemap: false }
+
+exclude: [README.md, AGENTS.md, CLAUDE.md, Gemfile, Gemfile.lock]

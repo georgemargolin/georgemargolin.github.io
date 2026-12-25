@@ -1,0 +1,9 @@
+{%- assign trip = include.trip -%}
+{%- assign cover = trip.cover | default: trip.photos[0].src -%}
+<li>
+  <a class="card" href="{{ trip.url | relative_url }}">
+    <span class="card-photo">{% if cover %}<img src="{{ cover | relative_url }}" alt="" loading="lazy">{% endif %}</span>
+    <strong>{{ trip.title | escape }}</strong>
+    <span class="meta">{% if trip.location and trip.location != '' %}{{ trip.location | escape }}, {% endif %}{{ trip.date | date: "%B %Y" }}</span>
+  </a>
+</li>

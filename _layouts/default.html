@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173f4f'/><path d='M5 24l8-13 5 8 3-4 6 9z' fill='%23e3a63f'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.home.name }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/trips/' | relative_url }}"{% if page.url contains '/trips/' %} aria-current="page"{% endif %}>Trips</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#family' | relative_url }}">Family</a>
+    </nav>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="wrap">
+    <p>© {{ site.time | date: "%Y" }} {{ site.data.home.name }}</p>
+    <a href="{{ '/admin/' | relative_url }}" rel="nofollow">Edit site</a>
+  </footer>
+</body>
+</html>
