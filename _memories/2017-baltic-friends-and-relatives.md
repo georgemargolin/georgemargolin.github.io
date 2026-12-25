@@ -59,6 +59,4 @@ photos:
     caption: "Gorskaja Cemetry"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-friends-and-relatives/bogoslov2.webp
     caption: "Gorskaja Cemetry"
-videos:
-  - https://www.youtube.com/watch?v=N3ISUUO0CSo
 ---

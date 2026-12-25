@@ -116,6 +116,4 @@ photos:
 videos:
   - https://www.youtube.com/watch?v=UPVNGdyAmaA
   - https://www.youtube.com/watch?v=fVuxq9EllCM
-  - https://www.youtube.com/watch?v=bMT1y-H0_JA
-  - https://www.youtube.com/watch?v=-FF9Gh-mdAk
 ---

@@ -167,9 +167,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2023-arabian-gulf-cruise-muscat-part-2/mus161.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=Rh8HBrU3Hy4
-  - https://www.youtube.com/watch?v=2L-4eCqBCrs
-  - https://www.youtube.com/watch?v=qw7Iq7EniHA
-  - https://www.youtube.com/watch?v=o5NkJvrdwkk
 ---

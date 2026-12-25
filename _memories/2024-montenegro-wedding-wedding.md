@@ -47,8 +47,4 @@ photos:
     caption: ""
 videos:
   - https://www.youtube.com/watch?v=mMCO5RnsTlQ
-  - https://www.youtube.com/watch?v=rwOHOEOEdAY
-  - https://www.youtube.com/watch?v=VtXuGg0Qkro
-  - https://www.youtube.com/watch?v=YoWwzn2heBU
-  - https://www.youtube.com/watch?v=dVFPI5zVqss
 ---

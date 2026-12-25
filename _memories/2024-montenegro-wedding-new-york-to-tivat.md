@@ -29,10 +29,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2024-montenegro-wedding-new-york-to-tivat/trip12.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=mMCO5RnsTlQ
-  - https://www.youtube.com/watch?v=rwOHOEOEdAY
-  - https://www.youtube.com/watch?v=VtXuGg0Qkro
-  - https://www.youtube.com/watch?v=YoWwzn2heBU
-  - https://www.youtube.com/watch?v=p8p3J9PP6d0
 ---

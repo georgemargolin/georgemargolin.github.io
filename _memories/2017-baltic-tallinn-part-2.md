@@ -155,8 +155,4 @@ photos:
     caption: "Tallinn Bus Station"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-tallinn-part-2/tal133.webp
     caption: "Estonian - Russian border"
-videos:
-  - https://www.youtube.com/watch?v=Wn0j8DrEC2c
-  - https://www.youtube.com/watch?v=mypgWmryWrI
-  - https://www.youtube.com/watch?v=ZD8YPY8RBQc
 ---

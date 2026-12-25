@@ -96,7 +96,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-havana-cruise-havana-day-1-part-2/hav94.webp
     caption: "Tropicana show"
 videos:
-  - https://www.youtube.com/watch?v=KMRpbyhMXpk
   - https://www.youtube.com/watch?v=D_34MkUNND8
-  - https://www.youtube.com/watch?v=zjKo7EK6_r0
 ---

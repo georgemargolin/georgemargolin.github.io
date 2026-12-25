@@ -155,9 +155,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2024-south-america-cruise-montevideo/mtv75.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=F2sepCUnENg
-  - https://www.youtube.com/watch?v=0lrcjmhcYRw
-  - https://www.youtube.com/watch?v=S5y9mx6hDvo
-  - https://www.youtube.com/watch?v=-ZKbpNsk94g
 ---

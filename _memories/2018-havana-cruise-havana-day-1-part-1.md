@@ -104,7 +104,6 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-havana-cruise-havana-day-1-part-1/hav49.webp
     caption: "Che"
 videos:
-  - https://www.youtube.com/watch?v=KMRpbyhMXpk
   - https://www.youtube.com/watch?v=N4ZMYokojGw
   - https://www.youtube.com/watch?v=zjKo7EK6_r0
 ---

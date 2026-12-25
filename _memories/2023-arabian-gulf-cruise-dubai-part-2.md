@@ -163,9 +163,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2023-arabian-gulf-cruise-dubai-part-2/db2-79.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=YsMrvWgK6V4
-  - https://www.youtube.com/watch?v=y7Ao0kyktqk
-  - https://www.youtube.com/watch?v=oQLZfxpOCC0
-  - https://www.youtube.com/watch?v=IdejM6wCkxA
 ---

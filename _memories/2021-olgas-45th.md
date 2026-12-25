@@ -68,7 +68,6 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2021-olgas-45th/olga33.webp
     caption: "At Olga's home"
 videos:
-  - https://www.youtube.com/watch?v=52Vmukuf-Ks
   - https://www.youtube.com/watch?v=QH85aml3SUA
   - https://www.youtube.com/watch?v=LocpsQQuVu8
   - https://www.youtube.com/watch?v=pr7WMoxwRi4

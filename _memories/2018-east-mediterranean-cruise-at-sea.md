@@ -41,6 +41,4 @@ photos:
     caption: "Sunset at sea"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-east-mediterranean-cruise-at-sea/sea18.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=t8FRMG8nyIE
 ---

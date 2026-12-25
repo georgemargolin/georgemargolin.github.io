@@ -125,9 +125,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-east-mediterranean-cruise-walking-in-venice-day-2-part-1/v157.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=VYlteN70iuI
-  - https://www.youtube.com/watch?v=YKUd8QbLp3U
-  - https://www.youtube.com/watch?v=Sa_-zw7YFEI
-  - https://www.youtube.com/watch?v=Rf9FJqX_qYE
 ---

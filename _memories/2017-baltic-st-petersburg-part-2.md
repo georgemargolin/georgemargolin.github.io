@@ -119,24 +119,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/pet117.webp
     caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/savior-on-spilled-blood.webp
-    caption: "Church of the Savior on Spilled Blood"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/winter-palace.webp
-    caption: "Winter Palace"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/palace-square.webp
-    caption: "Palace Square and the Alexander Column"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/moika.webp
-    caption: ""
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/kazan-cathedral-in-st-petersburg-russia.webp
-    caption: "Kazan Cathedral"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/peter-paul.webp
-    caption: "Palace Bridge at night"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/nevsky-prospekt-stpetersburg.webp
-    caption: "Nevsky Prospect"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/st-isaak.webp
-    caption: "St. Isaac's Cathedral"
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-baltic-st-petersburg-part-2/astoria.webp
-    caption: "St. Isaac's Cathedral"
-videos:
-  - https://www.youtube.com/watch?v=N3ISUUO0CSo
 ---

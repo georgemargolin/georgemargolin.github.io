@@ -95,7 +95,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-havana-cruise-havana-day-2-part-2/hav240.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=FrsCFmLMmVQ
-  - https://www.youtube.com/watch?v=N4ZMYokojGw
 ---

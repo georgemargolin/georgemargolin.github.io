@@ -144,7 +144,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-east-mediterranean-cruise-bay-of-kotor/kot69.webp
     caption: ""
 videos:
-  - https://www.youtube.com/watch?v=F_3L3HBwPhI
-  - https://www.youtube.com/watch?v=vwyrJRXP-XE
   - https://www.youtube.com/watch?v=4O6Sid3Uqh0
 ---

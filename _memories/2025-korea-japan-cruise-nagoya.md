@@ -135,9 +135,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2025-korea-japan-cruise-nagoya/nagoya65.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=ktCv_69ckwE
-  - https://www.youtube.com/watch?v=EC2rOFE5TCs
-  - https://www.youtube.com/watch?v=bMT1y-H0_JA
-  - https://www.youtube.com/watch?v=-FF9Gh-mdAk
 ---

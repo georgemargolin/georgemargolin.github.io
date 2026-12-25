@@ -58,8 +58,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-east-mediterranean-cruise-venice-from-the-ship/v26.webp
     caption: "At the cruise terminal, Venice"
 videos:
-  - https://www.youtube.com/watch?v=VYlteN70iuI
-  - https://www.youtube.com/watch?v=YKUd8QbLp3U
-  - https://www.youtube.com/watch?v=Sa_-zw7YFEI
   - https://www.youtube.com/watch?v=BCBoCx-Cs2E
 ---

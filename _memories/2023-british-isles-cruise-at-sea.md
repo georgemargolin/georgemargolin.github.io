@@ -53,9 +53,4 @@ photos:
     caption: "Dinner on Norwegian Dawn"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2023-british-isles-cruise-at-sea/sea24.webp
     caption: "Dinner on Norwegian Dawn"
-videos:
-  - https://www.youtube.com/watch?v=Bcpm1CRg1Sc
-  - https://www.youtube.com/watch?v=BfKtlsUU0D0
-  - https://www.youtube.com/watch?v=V5q8f_eluOg
-  - https://www.youtube.com/watch?v=q6f-ZC1fyKg
 ---

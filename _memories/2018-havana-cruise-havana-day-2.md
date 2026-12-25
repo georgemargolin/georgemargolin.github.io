@@ -132,7 +132,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-havana-cruise-havana-day-2/hav157.webp
     caption: ""
 videos:
-  - https://www.youtube.com/watch?v=KMRpbyhMXpk
-  - https://www.youtube.com/watch?v=N4ZMYokojGw
   - https://www.youtube.com/watch?v=TF1KSfCm4t4
 ---

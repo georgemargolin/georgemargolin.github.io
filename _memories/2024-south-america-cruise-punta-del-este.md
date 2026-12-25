@@ -174,6 +174,4 @@ photos:
 videos:
   - https://www.youtube.com/watch?v=Zl0Y3TJfix4
   - https://www.youtube.com/watch?v=numBvzMwQmY
-  - https://www.youtube.com/watch?v=S5y9mx6hDvo
-  - https://www.youtube.com/watch?v=-ZKbpNsk94g
 ---

@@ -44,6 +44,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-havana-cruise-miami/mia19.webp
     caption: "At the Empress of the Seas"
 videos:
-  - https://www.youtube.com/watch?v=KMRpbyhMXpk
   - https://www.youtube.com/watch?v=1y069j4CE2U
 ---

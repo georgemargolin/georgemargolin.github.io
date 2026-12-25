@@ -88,5 +88,4 @@ photos:
 videos:
   - https://www.youtube.com/watch?v=F_3L3HBwPhI
   - https://www.youtube.com/watch?v=vwyrJRXP-XE
-  - https://www.youtube.com/watch?v=4O6Sid3Uqh0
 ---

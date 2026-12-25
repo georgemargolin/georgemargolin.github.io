@@ -43,7 +43,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-west-mediterranean-cruise-at-sea/bar66.webp
     caption: "Inside Costa Diadema"
-videos:
-  - https://www.youtube.com/watch?v=Y_4vaIE2seQ
-  - https://www.youtube.com/watch?v=ElP_kHshbcw
 ---

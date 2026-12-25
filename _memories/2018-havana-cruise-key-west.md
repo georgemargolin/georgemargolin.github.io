@@ -162,7 +162,6 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-havana-cruise-key-west/kw78.webp
     caption: ""
 videos:
-  - https://www.youtube.com/watch?v=KMRpbyhMXpk
   - https://www.youtube.com/watch?v=vizRwtJqgl4
   - https://www.youtube.com/watch?v=BRTqZ1YXi7o
 ---

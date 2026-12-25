@@ -72,6 +72,4 @@ photos:
     caption: "View of Manhattan at night"
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2017-new-york-city-staten-island-ferry/stev2.webp
     caption: "View of Manhattan at night"
-videos:
-  - https://www.youtube.com/watch?v=pnUqSTAMCO4
 ---

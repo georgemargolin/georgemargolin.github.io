@@ -105,9 +105,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2018-east-mediterranean-cruise-florence-part-2/fl96.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=IlbJQUVTWaw
-  - https://www.youtube.com/watch?v=S0_zfTN5_jI
-  - https://www.youtube.com/watch?v=bf_X9w5oKZU
-  - https://www.youtube.com/watch?v=3KQ-gIdJmF4
 ---

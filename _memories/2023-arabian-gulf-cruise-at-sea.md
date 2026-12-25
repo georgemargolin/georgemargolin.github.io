@@ -23,8 +23,4 @@ photos:
     caption: ""
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2023-arabian-gulf-cruise-at-sea/sby9.webp
     caption: ""
-videos:
-  - https://www.youtube.com/watch?v=MTbhn9XM_hs
-  - https://www.youtube.com/watch?v=A_34L4NSZac
-  - https://www.youtube.com/watch?v=FAfefjofgzw
 ---

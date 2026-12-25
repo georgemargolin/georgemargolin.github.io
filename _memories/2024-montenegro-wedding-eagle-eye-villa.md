@@ -142,9 +142,5 @@ photos:
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2024-montenegro-wedding-eagle-eye-villa/vil68.webp
     caption: ""
 videos:
-  - https://www.youtube.com/watch?v=mMCO5RnsTlQ
-  - https://www.youtube.com/watch?v=rwOHOEOEdAY
   - https://www.youtube.com/watch?v=isUwydQu-Ys
-  - https://www.youtube.com/watch?v=YoWwzn2heBU
-  - https://www.youtube.com/watch?v=p8p3J9PP6d0
 ---

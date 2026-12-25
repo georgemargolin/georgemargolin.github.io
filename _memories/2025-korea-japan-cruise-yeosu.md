@@ -124,6 +124,5 @@ photos:
 videos:
   - https://www.youtube.com/watch?v=tcq-kHr4mtU
   - https://www.youtube.com/watch?v=hPmCee2cdvc
-  - https://www.youtube.com/watch?v=dHFWQDaQYT4
   - https://www.youtube.com/watch?v=ohumfkUA2yI
 ---
