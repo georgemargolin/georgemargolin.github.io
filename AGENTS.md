@@ -6,6 +6,7 @@ Static Jekyll site. GitHub Pages builds `main` itself (Jekyll 3.10, no Actions),
 - Their photos live in the S3 bucket `georgemargolin-photos`, not in git. `photos/family/` holds only the home page pictures.
 - `infra/setup.sh`: creates the bucket, the thumbnail Lambda (`photos/x` to `thumbs/x`) and George's bucket-only key. Safe to rerun.
 - `_data/home.yml`: home page text and family list.
+- `MISSING.md`: photos and videos that could not be copied from the old site. Delete a line once its originals are uploaded.
 - `admin/config.yml`: the Sveltia CMS form George uses. If you add or rename a field in the templates, change it here too.
 - The original hand-made pages (`old/`) were removed. They are in git history before the redesign, and the full old site is at https://georgemargolin.x10host.com.
 
