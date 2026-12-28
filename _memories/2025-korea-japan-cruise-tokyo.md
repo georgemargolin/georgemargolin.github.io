@@ -4,9 +4,9 @@ date: 2025-10-06
 location: Japan
 cover: ''
 photos:
-  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2025-korea-japan-cruise-tokyo/tokyo1.webp
-    caption: ''
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2025-korea-japan-cruise-tokyo/tokyo2.webp
+    caption: ''
+  - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2025-korea-japan-cruise-tokyo/tokyo1.webp
     caption: ''
   - src: https://georgemargolin-photos.s3.us-east-1.amazonaws.com/photos/2025-korea-japan-cruise-tokyo/tokyo3.webp
     caption: ''
